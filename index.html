@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VIRALIZA.IA — +300 Vídeos & Filmes Animados com IA Prontos Para Postar | R$ 27,00</title>
+    <meta
+      name="description"
+      content="Baixe +300 vídeos e filmes animados com IA em 4K (Pixar 3D, Studio Ghibli, Anime, Quadrinho HQ, Realista e Cyberpunk) prontos para postar no TikTok, Reels e Shorts sem marca d'água."
+    />
+    <meta name="theme-color" content="#09090B" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- OpenGraph / WhatsApp / Instagram / Facebook Ads Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta
+      property="og:title"
+      content="VIRALIZA.IA — +300 Vídeos & Filmes Animados com IA Prontos Para Postar"
+    />
+    <meta
+      property="og:description"
+      content="Pixar 3D, Studio Ghibli, Anime, Quadrinho HQ e Realista. Sem marca d'água, com ganchos de 3s, legendas prontas e 3 bônus por apenas R$ 27,00."
+    />
+    <meta property="og:image" content="./images/estilo-pixar-3d.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Configuração editável direto no Gerenciador de Arquivos da Hostinger -->
+    <script src="./config.js"></script>
+    <script>
+      (function () {
+        var cfg = window.VIRALIZA_CONFIG || {};
+        // Inicialização automática do Meta Pixel (se preenchido em config.js)
+        if (cfg.metaPixelId) {
+          !(function (f, b, e, v, n, t, s) {
+            if (f.fbq) return;
+            n = f.fbq = function () {
+              n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+            };
+            if (!f._fbq) f._fbq = n;
+            n.push = n;
+            n.loaded = !0;
+            n.version = '2.0';
+            n.queue = [];
+            t = b.createElement(e);
+            t.async = !0;
+            t.src = v;
+            s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s);
+          })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+          window.fbq('init', cfg.metaPixelId);
+          window.fbq('track', 'PageView');
+        }
+        // Inicialização automática do TikTok Pixel (se preenchido em config.js)
+        if (cfg.tiktokPixelId) {
+          !(function (w, d, t) {
+            w.TiktokAnalyticsObject = t;
+            var ttq = (w[t] = w[t] || []);
+            ttq.methods = ['page', 'track', 'identify', 'instances', 'debug', 'on', 'off', 'once', 'ready', 'alias', 'group', 'enableCookie'];
+            ttq.setAndDefer = function (t, e) {
+              t[e] = function () {
+                t.push([e].concat(Array.prototype.slice.call(arguments, 0)));
+              };
+            };
+            for (var i = 0; i < ttq.methods.length; i++) ttq.setAndDefer(ttq, ttq.methods[i]);
+            ttq.load = function (e) {
+              var n = 'https://analytics.tiktok.com/i18n/pixel/events.js';
+              var a = d.createElement('script');
+              a.type = 'text/javascript';
+              a.async = !0;
+              a.src = n + '?sdkid=' + e + '&lib=' + t;
+              var s = d.getElementsByTagName('script')[0];
+              s.parentNode.insertBefore(a, s);
+            };
+            ttq.load(cfg.tiktokPixelId);
+            ttq.page();
+          })(window, document, 'ttq');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#09090B] text-[#FAFAFA] antialiased selection:bg-[#D9FF00] selection:text-[#09090B]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
