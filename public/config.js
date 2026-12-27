@@ -12,4 +12,3 @@ window.VIRALIZA_CONFIG = {
   tiktokPixelId: '',
 };
 
-
